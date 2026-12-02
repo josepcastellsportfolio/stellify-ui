@@ -183,7 +183,7 @@ export function ChatComposer({
               <button
                 type="button"
                 onClick={onStop}
-                className="relative inline-flex size-9 shrink-0 items-center justify-center rounded-full bg-foreground text-background transition-[transform,background-color] duration-(--duration-fast) hover:bg-foreground/90 active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--focus) sm:size-8 [@media(pointer:coarse)]:after:absolute [@media(pointer:coarse)]:after:-inset-1"
+                className="relative inline-flex size-9 shrink-0 items-center justify-center rounded-full bg-foreground text-background transition-[transform,background-color] duration-(--duration-fast) hover:bg-foreground/90 active:scale-[0.97] motion-reduce:active:scale-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--focus) sm:size-8 [@media(pointer:coarse)]:after:absolute [@media(pointer:coarse)]:after:-inset-1"
               >
                 <Square className="size-3 fill-current" aria-hidden />
                 <span className="sr-only">{l.stop}</span>
@@ -195,7 +195,7 @@ export function ChatComposer({
                 className={cn(
                   "relative inline-flex size-9 shrink-0 items-center justify-center rounded-full transition-[transform,background-color] duration-(--duration-fast) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--focus) sm:size-8 [@media(pointer:coarse)]:after:absolute [@media(pointer:coarse)]:after:-inset-1",
                   canSend
-                    ? "bg-primary text-primary-foreground hover:bg-primary/90 active:scale-[0.97]"
+                    ? "bg-primary text-primary-foreground hover:bg-primary/90 active:scale-[0.97] motion-reduce:active:scale-100"
                     : "cursor-not-allowed bg-foreground/12 text-muted-foreground"
                 )}
               >
