@@ -72,7 +72,7 @@ const InteluiChatPanel: FC<InteluiChatPanelProps> = ({
       aria-hidden={!expanded}
       className={cn(
         "absolute bottom-full left-0 right-0 mb-2 flex flex-col overflow-hidden rounded-lg bg-popover text-popover-foreground shadow-(--shadow-overlay)",
-        "transition-[max-height,opacity] duration-200 ease-out",
+        "transition-[max-height,opacity] duration-(--duration-base) ease-(--ease-out)",
         reducedMotion && "transition-none",
         expanded ? "max-h-[60vh] opacity-100" : "pointer-events-none max-h-0 opacity-0",
       )}
@@ -132,7 +132,7 @@ const InteluiChatPanel: FC<InteluiChatPanelProps> = ({
                   m.role === "user" ? "items-end" : "items-start",
                 )}
               >
-                <span className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
+                <span className="font-mono text-[11px] uppercase tracking-(--tracking-mono-caps) text-muted-foreground">
                   {m.role === "user" ? labels.you : labels.assistant}
                 </span>
                 <span

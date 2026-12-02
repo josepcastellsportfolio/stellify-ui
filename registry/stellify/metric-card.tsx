@@ -140,7 +140,7 @@ const MetricCard: FC<MetricCardProps> = ({
           className={cn(
             "text-muted-foreground",
             compact
-              ? "text-[11px] uppercase leading-tight tracking-wide"
+              ? "font-mono text-[11px] uppercase leading-tight tracking-(--tracking-mono-caps)"
               : "text-sm"
           )}
         >

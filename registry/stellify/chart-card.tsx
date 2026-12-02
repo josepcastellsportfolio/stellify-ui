@@ -56,7 +56,7 @@ function CenteredState({
   return (
     <div className="flex flex-col items-center justify-center py-12 text-center">
       {Icon && (
-        <div className="mb-4 rounded-full bg-surface-3 p-4 text-muted-foreground">
+        <div className="mb-4 rounded-md bg-surface-3 p-4 text-muted-foreground">
           <Icon className="h-8 w-8 text-muted-foreground" />
         </div>
       )}

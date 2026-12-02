@@ -50,10 +50,10 @@ const InteluiPill = forwardRef<HTMLButtonElement, InteluiPillProps>(
             : "hover:bg-primary hover:text-primary-foreground",
       )}
     >
-      <MessageSquareText className="h-5 w-5 shrink-0" strokeWidth={1.75} aria-hidden />
+      <MessageSquareText className="size-4 shrink-0" aria-hidden />
       <span
         className={cn(
-          "whitespace-nowrap text-sm font-medium transition-opacity duration-150",
+          "whitespace-nowrap text-sm font-medium transition-opacity duration-(--duration-fast)",
           expanded ? "opacity-100" : "pointer-events-none opacity-0",
         )}
       >

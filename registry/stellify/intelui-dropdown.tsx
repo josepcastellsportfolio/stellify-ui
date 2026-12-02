@@ -1,5 +1,5 @@
 import { type FC } from "react"
-import { Clock, Plus, Sparkles, Zap } from "lucide-react"
+import { Plus, Zap } from "lucide-react"
 import { Switch } from "@/components/ui/switch"
 import { cn } from "@/lib/utils"
 import InteluiConversationList from "@/components/intelui/intelui-conversation-list"
@@ -32,8 +32,8 @@ export interface InteluiDropdownProps {
 }
 
 /**
- * Assistant popover content, in two labelled groups: Actions (Sparkles header,
- * Zap rows) and Conversations (Clock header, deletable history rows), plus the
+ * Assistant popover content, in two labelled groups: Actions (mono-caps header,
+ * Zap rows) and Conversations (mono-caps header, deletable history rows), plus the
  * intelUI switch. Engine-/i18n-agnostic — data + copy via props.
  */
 const InteluiDropdown: FC<InteluiDropdownProps> = ({
@@ -65,8 +65,7 @@ const InteluiDropdown: FC<InteluiDropdownProps> = ({
 
     {actions.length > 0 && (
       <div className="border-t border-border pt-2">
-        <p className="flex items-center gap-1.5 px-1 pb-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-          <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden />
+        <p className="px-1 pb-1 font-mono text-[11px] uppercase tracking-(--tracking-mono-caps) text-muted-foreground">
           {labels.actions}
         </p>
         <ul className="flex flex-col gap-0.5">
@@ -92,8 +91,7 @@ const InteluiDropdown: FC<InteluiDropdownProps> = ({
 
     <div className="border-t border-border pt-2">
       <div className="flex items-center justify-between gap-2 px-1 pb-1">
-        <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-          <Clock className="h-3.5 w-3.5 shrink-0" aria-hidden />
+        <p className="font-mono text-[11px] uppercase tracking-(--tracking-mono-caps) text-muted-foreground">
           {labels.conversations}
         </p>
         <button

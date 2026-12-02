@@ -148,7 +148,7 @@ export const MegaMenuPanel: FC<MegaMenuPanelProps> = ({
         aria-hidden="true"
         className={cn(
           "absolute inset-0 origin-top bg-popover shadow-(--shadow-overlay)",
-          motion === "css" && "animate-in fade-in-0 duration-200 motion-reduce:animate-none",
+          motion === "css" && "animate-in fade-in-0 duration-(--duration-base) motion-reduce:animate-none",
         )}
       />
       <div
@@ -156,7 +156,7 @@ export const MegaMenuPanel: FC<MegaMenuPanelProps> = ({
         className={cn(
           containerClassName,
           "relative grid grid-cols-12 gap-8 pb-12 pt-8 lg:gap-12",
-          motion === "css" && "animate-in fade-in-0 slide-in-from-top-2 duration-200 motion-reduce:animate-none",
+          motion === "css" && "animate-in fade-in-0 slide-in-from-top-2 duration-(--duration-base) motion-reduce:animate-none",
         )}
       >
         <div className="col-span-7 flex flex-col gap-10 lg:col-span-8">
@@ -174,7 +174,7 @@ export const MegaMenuPanel: FC<MegaMenuPanelProps> = ({
                         {renderOne(link, {
                           className: cn(
                             "inline-block text-base font-normal leading-snug text-foreground transition-colors",
-                            "duration-150 hover:text-primary lg:text-xl",
+                            "duration-(--duration-fast) hover:text-primary lg:text-xl",
                             FOCUS_RING,
                           ),
                           children: link.label,

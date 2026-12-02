@@ -165,7 +165,7 @@ export default function DataTable<T>({
     <div data-slot="data-table" className={cn("space-y-3", className)}>
       {toolbar}
 
-      <div data-slot="data-table-frame" className="overflow-hidden rounded-lg border bg-background">
+      <div data-slot="data-table-frame" className="overflow-hidden rounded-lg bg-surface-2 [--field:var(--surface-3)]">
         {bulkActions && selectionCount > 0 && (
           <div
             data-slot="data-table-bulk-bar"
@@ -298,7 +298,7 @@ export default function DataTable<T>({
                 <TableRow
                   key={key}
                   data-state={isSelected ? "selected" : undefined}
-                  className={rowClassName?.(row)}
+                  className={cn("hover:bg-surface-3/60", rowClassName?.(row))}
                 >
                   {selectable && (
                     <TableCell className="w-10 pr-0">

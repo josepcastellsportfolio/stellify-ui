@@ -146,12 +146,13 @@ export function ChatComposer({
         data-tone={tone}
         onPointerDown={onCardPointerDown}
         className={cn(
-          "flex cursor-text flex-col rounded-2xl border shadow-[0_1px_2px_rgb(0_0_0/4%),0_8px_24px_-12px_rgb(0_0_0/18%)] transition-[background-color,border-color] duration-(--duration-fast) dark:shadow-none",
-          // Typing focus shows as a stronger edge (a text box always matches :focus-visible, so a
-          // full outline would sit on the card the whole time); the caret marks the spot.
+          "flex cursor-text flex-col rounded-lg border-b transition-[background-color,border-color] duration-(--duration-fast)",
+          // A tonal surface with the field underline (3:1, like Input). Typing focus darkens the underline
+          // (a text box always matches :focus-visible, so a full outline would sit on the card the whole
+          // time); the caret marks the spot.
           tone === "private"
-            ? "border-brand/40 bg-brand-subtle has-[textarea:focus]:border-brand"
-            : "border-(--field-edge) bg-surface-1 has-[textarea:focus]:border-foreground/45"
+            ? "border-brand/60 bg-brand-subtle has-[textarea:focus]:border-brand"
+            : "border-field-edge bg-surface-2 has-[textarea:focus]:border-foreground"
         )}
       >
         {header}
@@ -182,7 +183,7 @@ export function ChatComposer({
               <button
                 type="button"
                 onClick={onStop}
-                className="relative inline-flex size-9 shrink-0 items-center justify-center rounded-full bg-foreground text-background transition-transform duration-(--duration-fast) hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--focus) sm:size-8 motion-reduce:hover:scale-100 [@media(pointer:coarse)]:after:absolute [@media(pointer:coarse)]:after:-inset-1"
+                className="relative inline-flex size-9 shrink-0 items-center justify-center rounded-full bg-foreground text-background transition-[transform,background-color] duration-(--duration-fast) hover:bg-foreground/90 active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--focus) sm:size-8 [@media(pointer:coarse)]:after:absolute [@media(pointer:coarse)]:after:-inset-1"
               >
                 <Square className="size-3 fill-current" aria-hidden />
                 <span className="sr-only">{l.stop}</span>
@@ -194,7 +195,7 @@ export function ChatComposer({
                 className={cn(
                   "relative inline-flex size-9 shrink-0 items-center justify-center rounded-full transition-[transform,background-color] duration-(--duration-fast) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--focus) sm:size-8 [@media(pointer:coarse)]:after:absolute [@media(pointer:coarse)]:after:-inset-1",
                   canSend
-                    ? "bg-primary text-primary-foreground hover:scale-105 motion-reduce:hover:scale-100"
+                    ? "bg-primary text-primary-foreground hover:bg-primary/90 active:scale-[0.97]"
                     : "cursor-not-allowed bg-foreground/12 text-muted-foreground"
                 )}
               >

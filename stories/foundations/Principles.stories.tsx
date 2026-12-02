@@ -61,8 +61,8 @@ export const Motion: Story = {
           <Button variant="secondary">Cancelar</Button>
         </Demo>
         <Demo
-          title="Interruptible + follow-through"
-          note="Click options quickly: the indicator retargets from where it is (never queues) and lands with a small overshoot (--ease-spring). Same for the switch thumb."
+          title="Interruptible"
+          note="Click options quickly: the indicator retargets from where it is (never queues) and settles on --ease-out, no overshoot. Same for the switch thumb."
         >
           <SegmentedControl
             aria-label="Periodo"

@@ -24,7 +24,7 @@ export const Default: Story = {}
 export const InContext: Story = {
   render: args => (
     <article className="max-w-2xl">
-      <h1 className="text-4xl font-bold tracking-display">Desarrollo web a medida</h1>
+      <h1 className="text-4xl font-semibold tracking-(--tracking-display)">Desarrollo web a medida</h1>
       <p className="mt-4 leading-body text-muted-foreground">
         Webs rápidas, accesibles y fáciles de mantener para negocios que quieren dejar de depender de plantillas.
       </p>

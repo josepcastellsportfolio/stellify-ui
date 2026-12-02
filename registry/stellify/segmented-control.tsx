@@ -151,7 +151,7 @@ function SegmentedControl<T extends string>({
       <span
         aria-hidden
         data-slot="segmented-control-indicator"
-        className="absolute inset-y-[3px] left-0 -z-10 rounded-full bg-foreground transition-[transform,width,opacity] duration-(--duration-base) [transition-timing-function:var(--ease-spring),var(--ease-out),var(--ease-out)]"
+        className="absolute inset-y-[3px] left-0 -z-10 rounded-full bg-foreground transition-[transform,width,opacity] duration-(--duration-base) ease-(--ease-out)"
         style={indicator}
       />
       {options.map((o) => {
