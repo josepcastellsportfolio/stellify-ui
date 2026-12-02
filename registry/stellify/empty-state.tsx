@@ -33,7 +33,7 @@ const EmptyState: FC<EmptyStateProps> = ({
       {illustration ? (
         <Illustration name={illustration} className="mb-5 w-28" />
       ) : Icon ? (
-        <div className="mb-4 rounded-md bg-surface-2 p-4">
+        <div className="mb-4 rounded-md bg-surface-3 p-4">
           <Icon className="size-8 text-muted-foreground" aria-hidden />
         </div>
       ) : null}

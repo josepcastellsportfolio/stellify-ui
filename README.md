@@ -205,7 +205,7 @@ The intelUI assistant pieces. Experimental: they may change without a migration 
 | `intelui-tabs` | component | Horizontal scrollable tab strip for open conversations: per-tab close cross + a new-conversation button. Props-only. |
 | `intelui-chat-panel` | component | Upward-expanding transcript panel: context header, tab strip, suggestion chips and message log. max-height transition. Props-only. |
 | `intelui-floating-bar` | component | Floating assistant input bar: portaled, anchored to the sidebar edge via --intelui-sidebar-w, grows from the icon. Send/stop (spinner+cancel), focus suggestions, caret-up chat panel. Props-only. |
-| `intelui-dropdown` | component | Assistant popover content in two groups: Actions (Sparkles/Zap) and Conversations (Clock, deletable history), plus the intelUI switch. Props-only. |
+| `intelui-dropdown` | component | Assistant popover content in two groups: Actions (Zap rows) and Conversations (deletable history), each under a mono-caps label, plus the intelUI switch. Props-only. |
 | `intelui-highlight` | style | Assistant-actionable highlight: --intelui-accent token + a soft persistent outline on [data-intelui-actionable], reinforced on hover/focus and when [data-selected]. Respects reduced motion. Pairs with the Actionable wrapper. |
 | `actionable` | component | Domain-agnostic wrapper that marks an entity as assistant-actionable: paints data-intelui-actionable / data-intelui-type / data-selected for the intelui-highlight layer. asChild (Slot) merges markers onto the child without an extra node or competing handlers. Props-only. |
 | `intelui-chip` | component | Removable selected-entity chip for the assistant input: label + trailing ✕, --intelui-accent border, data-intelui-type accent. Props-only. |

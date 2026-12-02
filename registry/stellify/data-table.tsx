@@ -165,7 +165,7 @@ export default function DataTable<T>({
     <div data-slot="data-table" className={cn("space-y-3", className)}>
       {toolbar}
 
-      <div data-slot="data-table-frame" className="overflow-hidden rounded-lg bg-surface-2 [--field:var(--surface-3)]">
+      <div data-slot="data-table-frame" className="overflow-hidden rounded-lg bg-surface-2 [--field-hover:color-mix(in_oklch,var(--surface-3)_85%,var(--foreground))] [--field:var(--surface-3)]">
         {bulkActions && selectionCount > 0 && (
           <div
             data-slot="data-table-bulk-bar"
