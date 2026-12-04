@@ -472,7 +472,7 @@ function ModelPickerPanel({
       </div>
 
       <div className="flex min-w-0 flex-1 flex-col">
-        <div className="flex items-center gap-2 border-b px-3 focus-within:shadow-[inset_0_-2px_0_var(--focus)]">
+        <div className="flex items-center gap-2 border-b px-3 focus-within:outline-2 focus-within:-outline-offset-2 focus-within:outline-(--focus)">
           <Search className="size-4 shrink-0 text-muted-foreground" aria-hidden />
           <input
             ref={searchRef}

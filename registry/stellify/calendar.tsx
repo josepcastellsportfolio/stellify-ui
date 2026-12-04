@@ -79,7 +79,7 @@ function Calendar({
         month_grid: "w-full border-collapse",
         weekdays: "grid grid-cols-7 gap-1",
         weekday:
-          "flex h-8 items-center justify-center text-[0.7rem] font-medium uppercase tracking-wide text-muted-foreground",
+          "flex h-8 items-center justify-center font-mono text-[11px] uppercase tracking-(--tracking-mono-caps) text-muted-foreground",
         week: "mt-1 grid grid-cols-7 gap-1",
         week_number_header: "h-[var(--cell-size)] select-none",
         week_number:

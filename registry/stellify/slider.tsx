@@ -30,7 +30,7 @@ const Slider = React.forwardRef<
         <SliderPrimitive.Thumb
           key={i}
           {...thumbProps}
-          className="block h-5 w-5 rounded-full bg-primary transition-transform duration-(--duration-fast) hover:scale-110 disabled:pointer-events-none"
+          className="block h-5 w-5 rounded-full bg-primary transition-colors duration-(--duration-fast) hover:bg-primary/90 disabled:pointer-events-none"
         />
       ))}
     </SliderPrimitive.Root>

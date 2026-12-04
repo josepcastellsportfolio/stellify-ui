@@ -9,6 +9,7 @@ Storybook shows every token under **Foundations**. How components behave (motion
 
 - **Tone, not boxes.** Containers are told apart by `surface-1/2/3`. A 1px `hairline` only between rows and sections, never around a box.
 - **No glows.** No translucent focus halos, `ring-offset`, colored shadows, `backdrop-blur` or gradients.
+  One exception: the photo scrim in `nav-preview-card`, a neutral fade from the card's own background (`--nav-preview-bg`, 92% → 20% via `color-mix`) so the title stays readable over the image. It is a legibility layer, not decoration, and carries no hue of its own.
 - **One shadow.** `--shadow-overlay`, only for things that float (popover, menu, dialog, tooltip). Use `shadow-(--shadow-overlay)`.
 - **Filled fields.** `bg-field`, `hover:bg-field-hover`, and a 1px `border-b border-field-edge` underline so the control is visible (WCAG 1.4.11). Invalid = `bg-danger-subtle` + `text-danger` message, no red border.
 - **One focus style.** A 2px solid `--focus` (ink) outline, offset 2px, set globally by the base layer. Components add none of their own.
@@ -29,7 +30,7 @@ Storybook shows every token under **Foundations**. How components behave (motion
 | Shape | `--radius-control` 4px, `--radius-container` 8px, `--radius-pill` |
 | Elevation | `--shadow-overlay` |
 | Focus | `--focus`, `--focus-width` 2px, `--focus-offset` 2px |
-| Motion | `--duration-fast` 120ms, `--duration-base` 240ms, `--duration-slow` 400ms, `--ease-out`, `--ease-in-out`, `--ease-spring` (overshoot for things that land), `--stagger-step` 40ms, `--delay-feedback` 150ms |
+| Motion | `--duration-fast` 120ms, `--duration-base` 240ms, `--duration-slow` 400ms, `--ease-out`, `--ease-in-out`, `--ease-spring` (overshoot, only for the success and stepper checks; controls use `--ease-out`), `--stagger-step` 40ms, `--delay-feedback` 150ms |
 | Touch | `--touch-target` 44px, the minimum hit area on coarse pointers |
 | Type | `--font-sans` Inter, `--font-mono` Geist Mono, `--tracking-display`, `--tracking-mono-caps` |
 | Site layout | `--container-max`, `--container-pad` |

@@ -13,7 +13,7 @@ under UX laws) and type. Each principle is either built into a component
 | Anticipation | Not used for UI moves. Hover states (tint, cursor) are the wind-up before a click. |
 | Staging | A dialog dims the page behind it (`bg-foreground/40`) so there is one thing to look at. One plate per empty screen. |
 | Pose to pose | Every component animates between two defined states (`data-state`), never an improvised path. |
-| Follow-through | `--ease-spring` gives a small overshoot to things that land: switch thumb, segmented and tab indicators, collapse chevrons. Never for things that leave. |
+| Follow-through | Kept to the moments that close something: the success check and the stepper's done check land with `--ease-spring`. Controls (switch thumb, segmented and tab indicators, collapse chevrons) settle on `--ease-out`, no overshoot. Never for things that leave. |
 | Slow in & slow out | `--ease-out` for entrances and feedback, `--ease-in-out` for moves across the screen. No linear easing except spinners. |
 | Moving in arcs | Not used: UI moves are short and straight. |
 | Secondary action | The checkbox's check lands with a small zoom; the chevron turns when a section opens. |
@@ -78,7 +78,7 @@ under UX laws above. "Rule" means it's for the code you write around the compone
 | Term | In the library |
 |---|---|
 | Kerning | On (`font-kerning: normal`, `optimizeLegibility`) for all text. |
-| Tracking | Display sizes tighten (`--tracking-display`), mono caps open up (`tracking-wide`). Body text is untouched. |
+| Tracking | Display sizes tighten (`--tracking-display`), mono caps open up (`tracking-(--tracking-mono-caps)`, always with `font-mono` at 11px; the only uppercase style). Nothing below 11px. Body text is untouched. |
 | Leading | Tailwind's text sizes carry their line height; long-form text uses `leading-relaxed`. |
 | x-height | Inter's tall x-height is why 13–14px UI text stays readable; don't swap the font for one with a small x-height. |
 | Tabular numbers | Tables, `time`, `data` and `output` use tabular figures by default; metrics and numeric columns add `font-mono tabular-nums`. |

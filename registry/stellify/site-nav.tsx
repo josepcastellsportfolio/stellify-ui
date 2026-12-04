@@ -337,7 +337,7 @@ export const SiteNav: FC<SiteNavProps> = ({
                 data-dimmed={openId && !expanded ? "" : undefined}
                 className={cn(
                   linkClass,
-                  "transition-colors duration-200 motion-reduce:transition-none",
+                  "transition-colors duration-(--duration-base) motion-reduce:transition-none",
                   expanded && "text-foreground",
                   "data-[dimmed]:text-muted-foreground",
                 )}
@@ -515,7 +515,7 @@ const MobileSheet: FC<MobileSheetProps> = ({ id, menu, links, brand, dock, label
       <nav aria-label={labels.mobileNav} className="relative min-h-0 flex-1 overflow-hidden">
         <div
           className={cn(
-            "flex h-full w-[200%] transition-transform duration-500 [transition-timing-function:cubic-bezier(0.32,0.72,0,1)]",
+            "flex h-full w-[200%] transition-transform duration-(--duration-slow) ease-(--ease-in-out)",
             "motion-reduce:transition-none",
             detail && "-translate-x-1/2",
           )}

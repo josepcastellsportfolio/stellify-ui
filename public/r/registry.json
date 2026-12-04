@@ -2859,7 +2859,7 @@
       "name": "intelui-dropdown",
       "type": "registry:component",
       "title": "InteluiDropdown",
-      "description": "Assistant popover content in two groups: Actions (Sparkles/Zap) and Conversations (Clock, deletable history), plus the intelUI switch. Props-only.",
+      "description": "Assistant popover content in two groups: Actions (Zap rows) and Conversations (deletable history), each under a mono-caps label, plus the intelUI switch. Props-only.",
       "categories": [
         "blocks/assistant"
       ],

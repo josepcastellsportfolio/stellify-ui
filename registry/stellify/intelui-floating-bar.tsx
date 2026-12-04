@@ -9,7 +9,7 @@ import {
   type KeyboardEvent,
 } from "react"
 import { createPortal } from "react-dom"
-import { ChevronUp, Loader2, Send, Sparkles, Square } from "lucide-react"
+import { ChevronUp, Loader2, MessageSquareText, Send, Square } from "lucide-react"
 import { cn } from "@/lib/utils"
 import InteluiChatPanel, {
   type InteluiChatPanelLabels,
@@ -166,7 +166,7 @@ const InteluiFloatingBar: FC<InteluiFloatingBarProps> = ({
             role="listbox"
             aria-label={labels.suggestionsTitle}
           >
-            <p className="px-1 pb-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+            <p className="px-1 pb-1 font-mono text-[11px] uppercase tracking-(--tracking-mono-caps) text-muted-foreground">
               {labels.suggestionsTitle}
             </p>
             <ul className="flex flex-col gap-0.5">
@@ -202,7 +202,7 @@ const InteluiFloatingBar: FC<InteluiFloatingBarProps> = ({
             opacity: entered ? 1 : 0,
             transition: reducedMotion
               ? "none"
-              : "width 200ms ease-out, opacity 200ms ease-out",
+              : "width var(--duration-base) var(--ease-out), opacity var(--duration-base) var(--ease-out)",
           }}
         >
           <button
@@ -211,12 +211,12 @@ const InteluiFloatingBar: FC<InteluiFloatingBarProps> = ({
             aria-label={labels.disable}
             title={labels.disable}
             className={cn(
-              "flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-primary",
+              "flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-primary",
               "transition-colors hover:bg-accent",
               "",
             )}
           >
-            <Sparkles className="h-5 w-5" strokeWidth={1.75} aria-hidden />
+            <MessageSquareText className="size-4" aria-hidden />
           </button>
           <input
             ref={inputRef}
@@ -236,7 +236,7 @@ const InteluiFloatingBar: FC<InteluiFloatingBarProps> = ({
               onClick={onCancel}
               aria-label={labels.stop}
               className={cn(
-                "group/stop flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-primary",
+                "group/stop flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-primary",
                 "transition-colors hover:bg-accent",
                 "",
               )}
@@ -256,7 +256,7 @@ const InteluiFloatingBar: FC<InteluiFloatingBarProps> = ({
               disabled={value.trim() === ""}
               aria-label={labels.send}
               className={cn(
-                "flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-primary",
+                "flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-primary",
                 "transition-colors hover:bg-accent disabled:opacity-40",
                 "",
               )}
@@ -271,7 +271,7 @@ const InteluiFloatingBar: FC<InteluiFloatingBarProps> = ({
             aria-controls="intelui-chat-panel"
             aria-label={chatExpanded ? labels.collapseChat : labels.expandChat}
             className={cn(
-              "flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-muted-foreground",
+              "flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-muted-foreground",
               "transition-[background-color,transform] hover:bg-accent",
               "",
               chatExpanded && "rotate-180",

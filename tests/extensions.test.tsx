@@ -46,6 +46,6 @@ describe("badge size and uppercase", () => {
         Tu vía
       </Badge>
     )
-    expect(screen.getByText("Tu vía")).toHaveClass("uppercase", "text-[10px]")
+    expect(screen.getByText("Tu vía")).toHaveClass("uppercase", "text-[11px]")
   })
 })

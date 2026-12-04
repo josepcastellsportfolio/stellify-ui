@@ -30,10 +30,10 @@ const badgeVariants = cva(
       size: {
         default: "px-2 py-0.5 text-xs [&>svg]:size-3.5",
         /** Compact tag, e.g. "TU VÍA" next to a card title or sidebar item. */
-        xs: "gap-1 px-1.5 py-0 text-[10px] leading-4 [&>svg]:size-3",
+        xs: "gap-1 px-1.5 py-0 text-[11px] leading-4 [&>svg]:size-3",
       },
       uppercase: {
-        true: "font-mono uppercase tracking-wide",
+        true: "font-mono uppercase tracking-(--tracking-mono-caps)",
         false: "",
       },
     },

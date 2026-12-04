@@ -99,7 +99,7 @@ export const LongFormArticle: FC<LongFormArticleProps> = ({
   <article className={cn("mx-auto w-full max-w-3xl px-[var(--container-pad)] py-16", className)}>
     {before}
 
-    <h1 className="text-balance text-3xl font-bold leading-[1.1] tracking-(--tracking-display) md:text-5xl">
+    <h1 className="text-balance text-3xl font-semibold leading-[1.1] tracking-(--tracking-display) md:text-5xl">
       {page.title}
     </h1>
 

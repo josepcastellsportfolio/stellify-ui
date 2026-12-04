@@ -162,11 +162,11 @@ export const NavPreviewCard: FC<NavPreviewCardProps> = ({
             decoding="async"
             width={640}
             height={400}
-            className="absolute inset-0 size-full object-cover transition-transform duration-500 ease-out group-hover/preview:scale-[1.03] motion-reduce:transition-none"
+            className="absolute inset-0 size-full object-cover"
           />
           <span
             data-slot="nav-preview-scrim"
-            className="absolute inset-0 [background-image:linear-gradient(to_top,oklch(0.16_0.02_265/0.92)_0%,oklch(0.16_0.02_265/0.2)_70%)]"
+            className="absolute inset-0 [background-image:linear-gradient(to_top,color-mix(in_oklch,var(--nav-preview-bg,oklch(0.16_0.02_265))_92%,transparent)_0%,color-mix(in_oklch,var(--nav-preview-bg,oklch(0.16_0.02_265))_20%,transparent)_70%)]"
           />
         </>
       ) : size === "lg" && decoration ? (
@@ -177,7 +177,7 @@ export const NavPreviewCard: FC<NavPreviewCardProps> = ({
       {/* Keyed so a new preview fades in instead of swapping text in place. */}
       <span
         key={previewKey ?? href}
-        className="relative flex flex-col gap-2 animate-in fade-in-0 duration-150 motion-reduce:animate-none"
+        className="relative flex flex-col gap-2 animate-in fade-in-0 duration-(--duration-fast) motion-reduce:animate-none"
       >
         <span className={cn("leading-tight tracking-(--tracking-display)", size === "lg" ? "text-2xl" : "text-lg")}>{title}</span>
         {summary && size === "lg" ? (

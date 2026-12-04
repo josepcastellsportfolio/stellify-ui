@@ -213,7 +213,7 @@ export const SiteChat: FC<SiteChatProps> = ({
               disabled={exhausted || phase !== "idle"}
               placeholder={l.inputPlaceholder}
               className={cn(
-                "flex-1 rounded-full bg-background px-4 py-2.5 text-sm transition-colors duration-(--duration-fast) hover:bg-surface-3",
+                "flex-1 rounded-md bg-background px-4 py-2.5 text-sm transition-colors duration-(--duration-fast) hover:bg-surface-3",
                 "",
               )}
             />
@@ -221,7 +221,7 @@ export const SiteChat: FC<SiteChatProps> = ({
               type="submit"
               disabled={!canSend}
               className={cn(
-                "inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5",
+                "inline-flex items-center gap-2 rounded-md bg-primary px-5 py-2.5",
                 "text-sm font-medium text-primary-foreground disabled:opacity-50",
                 "",
               )}

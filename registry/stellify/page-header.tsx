@@ -3,7 +3,7 @@ import type { FC, ReactNode } from "react"
 import { cn } from "@/lib/utils"
 
 export interface PageHeaderProps {
-  /** Small uppercase line above the title (e.g. "C3 · Búsqueda activa · Tiempo"). */
+  /** Small mono-caps line above the title (e.g. "C3 · Búsqueda activa · Tiempo"). */
   eyebrow?: string
   /** Page title. */
   title: string
@@ -35,9 +35,9 @@ const PageHeader: FC<PageHeaderProps> = ({
     <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
       <div className="space-y-1">
         {eyebrow && (
-          <p className="text-xs font-semibold uppercase tracking-widest text-primary">{eyebrow}</p>
+          <p className="font-mono text-[11px] uppercase tracking-(--tracking-mono-caps) text-muted-foreground">{eyebrow}</p>
         )}
-        <h1 className="text-2xl font-bold tracking-tight text-foreground">
+        <h1 className="text-2xl font-semibold tracking-(--tracking-display) text-foreground">
           {title}
         </h1>
         {description && (
